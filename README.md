@@ -1,25 +1,54 @@
+<div align="center">
+
 # Stévillis Sousa
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=stevillis&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=stevillis&layout=compact&theme=dracula"/>
+**Transformando dados em decisões estratégicas** · Ciência de Dados · Machine Learning e IA · Engenharia de Software
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-stevillis.com.br-06b6d4?style=flat-square&logo=googlechrome&logoColor=white)](https://stevillis.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-stevillis-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/stevillis)
+
 </div>
 
-Profissional de tecnologia com sólida base em Desenvolvimento de Sistemas, com atuação focada nas áreas de **Ciência de Dados e Engenharia de Dados**. Pós-graduado em Gestão e Ciência de Dados pela UFMT, meu objetivo é a **transformação de dados complexos em insights práticos**, apoiando a tomada de decisão estratégica por meio de análises exploratórias, automação de rotinas de dados (ETL) e modelagem preditiva.
+---
 
-Com experiência prática em bancos de dados relacionais de larga escala, possuo domínio na criação e manutenção de rotinas avançadas de extração e transformação de dados (Oracle SQL, PostgreSQL). Além disso, aplico técnicas de Machine Learning, desenvolvendo modelos e ferramentas analíticas que otimizam processos operacionais e geram grande valor de negócio.
+Cientista de Dados e Analista de Sistemas com **5+ anos de experiência** conectando problemas de negócio a soluções escaláveis de **Machine Learning, Inteligência Artificial (RAG/Agentes)** e **Engenharia de Software**.
 
-Visite o [meu portfólio](https://stevillis.com.br) para conhecer em detalhes os meus projetos na área de Dados e entrar em contato.
+> Para explorar estudos de caso completos ou conversar com a **MarIA** (minha assistente virtual compatibilidade com vagas), acesse **[stevillis.com.br](https://stevillis.com.br)**.
 
-## 🚀 Tecnologias e Ferramentas
+---
 
-Meu foco de estudos e desenvolvimento baseia-se no moderno ecossistema de Dados, contando com as seguintes tecnologias e ferramentas:
+## Frentes de Atuação
 
-| **Área** | **Tecnologia/Ferramenta** |
-|---------------|------------------------------|
-| **Linguagens & APIs** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) |
-| **Manipulação de Dados (ETL/EDA)** | ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) |
-| **Machine Learning & NLP**| ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) |
-| **Bancos de Dados** | ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) |
-| **Visualização de Dados & BI** | ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FF4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Seaborn](https://img.shields.io/badge/Seaborn-%2318BDBB.svg?style=for-the-badge&logo=seaborn&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) |
-| **Infraestrutura & DevOps** | ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-web-services&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9AB00.svg?style=for-the-badge&logo=google-colab&logoColor=white) |
+| Área | Foco de entrega | Tecnologias principais |
+| :--- | :--- | :--- |
+| **Análise de Dados e BI** | Dashboards, EDA e relatórios executivos para decisão | `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Plotly` `Streamlit` `Power BI` |
+| **Machine Learning e IA** | Modelos preditivos, NLP e agentes/chatbots com RAG | `Scikit-learn` `PyTorch` `LangChain` `LangGraph` |
+| **Engenharia de Software e Cloud** | APIs, pipelines ETL, integrações e sistemas críticos | `Django` `FastAPI` `Oracle SQL` `PostgreSQL` `MySQL` `GeneXus` `Selenium` `BeautifulSoup` `AWS` `Docker` |
+
+---
+
+## Projetos em Destaque
+
+| Projeto | Descrição | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Portfólio e Chatbot MarIA** | Site pessoal com blog, download rastreado de currículo e assistente RAG que responde sobre projetos e analisa *fit* de vagas. | Django, PostgreSQL (`pgvector`), LangChain, Tailwind CSS | [stevillis.com.br](https://stevillis.com.br) |
+| **Glassdoor Reviews Report** | Análise de sentimentos sobre avaliações de empresas de TI de Cuiabá usando modelo baseado em BERTimbau. | Python, PyTorch, BERTimbau, Streamlit | [Código](https://github.com/stevillis/glassdoor-reviews-report) · [Demo](https://glassdoor-reviews-report.streamlit.app/) |
+| **Sentiment Annotation Tool** | Ferramenta interativa para anotação e validação de sentimentos em textos do Glassdoor. | Python, Streamlit | [Código](https://github.com/stevillis/sentiment_annotation_tool) · [Demo](https://annotatillis.streamlit.app/) |
+| **Stevillearning (Learning Hub)** | Plataforma para organização e gestão de cursos, formações e currículos técnicos. | Python, Django, Tailwind CSS | [Código](https://github.com/stevillis/stevillearning) · [Demo](https://learning.stevillis.com.br) |
+
+---
+
+## Atividade no GitHub
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=stevillis&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=22d3ee&icon_color=22d3ee&text_color=cbd5e1&bg_color=00000000" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=stevillis&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=0891b2&icon_color=0891b2&text_color=334155&bg_color=00000000" />
+    <img alt="Estatísticas do GitHub de Stévillis Sousa" src="https://github-stats-extended.vercel.app/api?username=stevillis&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=06b6d4&icon_color=06b6d4&text_color=475569&bg_color=00000000" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=stevillis&layout=compact&hide_border=true&title_color=22d3ee&text_color=cbd5e1&bg_color=00000000" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=stevillis&layout=compact&hide_border=true&title_color=0891b2&text_color=334155&bg_color=00000000" />
+    <img alt="Linguagens mais usadas por Stévillis Sousa" src="https://github-stats-extended.vercel.app/api/top-langs/?username=stevillis&layout=compact&hide_border=true&title_color=06b6d4&text_color=475569&bg_color=00000000" />
+  </picture>
+</div>
